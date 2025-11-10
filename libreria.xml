@@ -1,0 +1,18 @@
+<Libreria>
+  <nombre>LectuLandia</nombre>
+  <ciudad>Guadalajara</ciudad>
+  <libros>
+    <libros>
+      <titulo>Drácula</titulo>
+      <autor>Bram Stocker</autor>
+      <editorial>978-8420674161</editorial>
+      <isbn>Alianza</isbn>
+    </libros>
+    <libros>
+      <titulo>1984</titulo>
+      <autor>George Orwell</autor>
+      <editorial>978-8499890944</editorial>
+      <isbn>Círculo</isbn>
+    </libros>
+  </libros>
+</Libreria>

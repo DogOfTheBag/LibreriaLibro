@@ -1,0 +1,15 @@
+{
+  "nombre" : "LectuLandia",
+  "ciudad" : "Guadalajara",
+  "libros" : [ {
+    "titulo" : "Drácula",
+    "autor" : "Bram Stocker",
+    "editorial" : "978-8420674161",
+    "isbn" : "Alianza"
+  }, {
+    "titulo" : "1984",
+    "autor" : "George Orwell",
+    "editorial" : "978-8499890944",
+    "isbn" : "Círculo"
+  } ]
+}
